@@ -6,7 +6,7 @@ This is the entry point of the application. This file contains the ```main``` fu
 
 ## `go.mod` and `go.sum`
 
-```go.mod``` acts similarly to the ```package.json``` file in ```npm``` projects. It lists and keeps track of the dependencies you install and use for your project, along with some metadata about the project itself. The ``go.sum``` file contains checksums, or cryptographic hashes, of the dependencies. It works similarly to the ```package-lock.json``` file in that it helps ensure that other people are using the same dependencies as you.
+```go.mod``` acts similarly to the ```package.json``` file in ```npm``` projects. It lists and keeps track of the dependencies you install and use for your project, along with some metadata about the project itself. The `go.sum` file contains checksums, or cryptographic hashes, of the dependencies. It works similarly to the ```package-lock.json``` file in that it helps ensure that other people are using the same dependencies as you.
 
 ## `common`
 
