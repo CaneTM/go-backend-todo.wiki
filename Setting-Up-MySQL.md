@@ -12,9 +12,9 @@ This goes over how to set up a sample database with a sample table. This table w
 
 - At the command line, log into your DBMS using the username and password you chose during installation. Your username is likely root, so you would run: `mysql -u root -p`
 
-- At the `mysql` command prompt, create the recordings database: `create database recordings;`
+- At the `mysql` command prompt, create the `GoBackendTodo` database: `create database GoBackendTodo;`
 
-- Change to the database you just created so you can add tables: `use recordings;`
+- Change to the database you just created so you can add tables: `use GoBackendTodo;`
 
 - Run the SQL script in the `db` folder to create the `album` table. You will use the `source` command to run the script: `source /path/to/db/demo.sql`
 
