@@ -12,6 +12,10 @@ This is the entry point of the application. This file contains the ```main``` fu
 
 This package contains anything that might be commonly used throughout the project. This includes constants, custom types, etc. 
 
+## `db`
+
+This folder is where all the SQL scripts will live.
+
 ## `handlers`
 
 This package will contain all your handlers. In Go, a handler is usually a function responsible for carrying out the appropriate functionality  for a particular endpoint. For this project, we will be expanding on this idea and making custom handlers for different endpoints, where a handler will call the appropriate service function based on the endpoint and type of request being received.
