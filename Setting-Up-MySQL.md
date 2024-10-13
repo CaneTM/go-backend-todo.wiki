@@ -2,7 +2,7 @@
 
 You will need to install MySQL. You can follow the directions [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/).
 
-You can additionally install MySQL workbench, which offers a GUI for interacting with the database tables. Can be downloaded [here](https://dev.mysql.com/downloads/workbench/). 
+You can additionally install MySQL Workbench, which offers a GUI for interacting with the database tables. Can be downloaded [here](https://dev.mysql.com/downloads/workbench/). 
 
 ## Setting Up A Database
 
