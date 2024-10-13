@@ -12,7 +12,7 @@ This package contains anything that might be commonly used throughout the projec
 
 ## `handlers`
 
-This package will contain all your handlers. In Go, a handler is usually a function responsible for carrying out the appropriate functionality  for a particular endpoint. For this project, we will be expanding on this idea and making custom handlers for different endpoints, where a handler will call the appropriate service function based on the endpoint and type of request being received (more to come later).
+This package will contain all your handlers. In Go, a handler is usually a function responsible for carrying out the appropriate functionality  for a particular endpoint. For this project, we will be expanding on this idea and making custom handlers for different endpoints, where a handler will call the appropriate service function based on the endpoint and type of request being received.
 
 ## `services`
 
