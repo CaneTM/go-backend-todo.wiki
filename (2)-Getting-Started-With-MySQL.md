@@ -16,7 +16,7 @@ This goes over how to set up a sample database with a sample table. This table w
 
 - Change to the database you just created so you can add tables: `use GoBackendTodo;`
 
-- Run the demo SQL script in the `db` folder to create the `album` table. You will use the `source` command to run the script: `source /path/to/db/demo.sql`
+- Run the demo SQL script in the `db` folder to create the `album` table: `source /path/to/db/demo.sql`
 
 - To verify that the script ran successfully, use a `SELECT` statement to view the contents of the `album` table: `SELECT * FROM album;`
 
