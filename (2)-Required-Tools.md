@@ -1,4 +1,12 @@
-## Installation
+# Go
+
+Go can be downloaded [here](https://go.dev/doc/install).
+
+# Postman
+
+Postman is a tool used to test out endpoints. It can be downloaded [here](https://www.postman.com/downloads/) (you do not need to create an account).
+
+# MySQL 
 
 You will need to install MySQL. You can follow the directions [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/).
 
